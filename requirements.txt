@@ -1,0 +1,7 @@
+asgiref==3.12.1
+Django==5.2.20
+django-cors-headers==4.9.0
+djangorestframework==3.18.3
+python-dotenv==1.2.4
+sqlparse==0.6.1
+typing_extensions==4.16.0
